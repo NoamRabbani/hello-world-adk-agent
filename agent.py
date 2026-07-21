@@ -62,8 +62,8 @@ except Exception as e:
 if "GOOGLE_CLOUD_LOCATION" not in os.environ:
     os.environ["GOOGLE_CLOUD_LOCATION"] = "us-central1"
 
-MODEL_COORDINATOR = "gemini-1.5-pro"
-MODEL_SPECIALIST = "gemini-2.0-flash"
+MODEL_COORDINATOR = "gemini-1.5-pro-002"
+MODEL_SPECIALIST = "gemini-2.0-flash-001"
 
 # ---------------------------------------------------------------------------
 # 5. Pydantic Schemas & Tools (Tool Design & Guided Error Handling)
