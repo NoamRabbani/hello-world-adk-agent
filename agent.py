@@ -59,9 +59,9 @@ try:
 except Exception as e:
     log_structured("otel_setup", {"status": "failed", "error": str(e)})
 
-# ---------------------------------------------------------------------------
-# 4. Model Constants (Strategic Routing)
-# ---------------------------------------------------------------------------
+if "GOOGLE_CLOUD_LOCATION" not in os.environ:
+    os.environ["GOOGLE_CLOUD_LOCATION"] = "us-central1"
+
 MODEL_COORDINATOR = "gemini-1.5-pro"
 MODEL_SPECIALIST = "gemini-2.0-flash"
 
